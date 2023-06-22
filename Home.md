@@ -1,8 +1,6 @@
 # バイナリフォーマット
 
-以下の仕様書に基づく。
-
-https://webassembly.github.io/spec/core/  (Release 2.0 (Draft 2023-06-14))
+参照: https://webassembly.github.io/spec/core/  (Release 2.0 (Draft 2023-06-14))
 
 ## 全体構造
 
